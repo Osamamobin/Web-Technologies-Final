@@ -1,0 +1,6 @@
+Options -Indexes
+
+# config.php and database.sql are only needed by PHP / phpMyAdmin, never by the browser.
+<FilesMatch "^(config\.php|database\.sql)$">
+    Require all denied
+</FilesMatch>
